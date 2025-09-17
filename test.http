@@ -1,0 +1,5 @@
+
+GET http://localhost:{{$dotenv PORT}}/corporativa/profesionales/v2
+?estado=inactivo
+&procedencia=externo
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c3VhcmlvIjoiY2ZhcmlhcyIsInJ1dCI6IiIsImlhdCI6MTc1ODE1MDUyMCwiZXhwIjoxNzU4MTU0MTIwfQ.z2f4eqdkoijeL17KN3208g3B5RmdW8qNTkd49meCuMc
